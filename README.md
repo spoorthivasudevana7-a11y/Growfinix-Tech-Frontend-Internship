@@ -3,6 +3,9 @@ Frontend Development Internship at Growfinix Tech – Student Task Manager proje
 
 # StudyFlow — Student Task Manager
 
+<img width="3000" height="2240" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/720a35de-b405-4bb4-94c8-6818a8f28fb2" />
+
+
 ### Growfinix Tech | Frontend Development Internship
 
 ![Internship](https://img.shields.io/badge/Internship-Growfinix%20Tech-blue)
@@ -58,7 +61,7 @@ The objective is to apply frontend development concepts through practical implem
 
 **Deliverables:** Dashboard source code, CSS documentation, screenshot, completion report, and demonstration video.
 
-[View Task 1 Folder](./task-1-student-task-manager-ui/)
+[View Task 1 Folder](./task-1-student-task-manager-ui/) 
 
 ### Task 2 — Responsive Web Design (Days 4–5)
 
