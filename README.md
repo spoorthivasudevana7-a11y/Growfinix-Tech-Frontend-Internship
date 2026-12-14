@@ -36,9 +36,9 @@ The objective is to apply frontend development concepts through practical implem
 
 **Live Project:** [Open StudyFlow](https://claude.ai/artifact/Q7daETMzHm8rkie8muFh8p)
 
-**GitHub Repository:** [[Add your repository URL]](https://github.com/spoorthivasudevana7-a11y/Growfinix-Tech-Frontend-Internship)
+**GitHub Repository:** [[Repository URL]](https://github.com/spoorthivasudevana7-a11y/Growfinix-Tech-Frontend-Internship)
 
-**LinkedIn Demonstrations:** [[Add your LinkedIn profile or demonstration posts]](https://lnkd.in/p/dQFw7eKM)
+**LinkedIn Demonstrations:** [[LinkedIn posts]](https://lnkd.in/p/dQFw7eKM)
 
 ---
 
