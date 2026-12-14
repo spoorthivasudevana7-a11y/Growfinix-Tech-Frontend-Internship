@@ -1,0 +1,17 @@
+# Growfinix Tech — Frontend Development Internship
+
+**Internship ID:** `GFX-2026-2117`  
+**Domain:** Frontend Development  
+**Assignment:** 15 Days: AI Integration – AI-assisted coding, debugging and testing (Starter)  
+**Duration:** 12 December 2026 – 28 December 2026  
+**Qualification:** B.Tech — Malla Reddy Deemed to be University  
+
+## Project: StudyFlow — Student Task Manager
+A progressive 5-milestone frontend web application built from initial UI design to responsive layout, interactive Local Storage task management, an AI-style help assistant, and final testing & GitHub Pages deployment.
+
+## Milestones
+1. **[Task 1: Student Task Manager UI (Days 1–3)](./task-1-student-task-manager-ui/)** — HTML5, CSS3, Bootstrap 5 dashboard interface, documentation, screenshot, and demo video.
+2. **Task 2: Responsive Web Design (Days 4–5)** — *Upcoming* (Mobile, tablet, and desktop layouts using Flexbox, Grid, and Media Queries).
+3. **Task 3: Interactive Task Management (Days 6–8)** — *Upcoming* (JavaScript CRUD, search, filter, status updates, and Local Storage persistence).
+4. **Task 4: AI-Powered Help Assistant (Days 9–11)** — *Upcoming* (Chat-style help assistant with suggested questions, demo responses, loading & error states).
+5. **Task 5: Testing and Project Deployment (Days 12–15)** — *Upcoming* (QA testing, bug fixes, accessibility, mobile optimization, and GitHub Pages deployment).

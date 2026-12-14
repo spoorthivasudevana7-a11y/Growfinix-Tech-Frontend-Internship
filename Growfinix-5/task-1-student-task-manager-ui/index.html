@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyFlow — Student Task Manager | Growfinix Tech Internship</title>
+
+  <!-- Bootstrap 5.3.3 CSS CDN Integration -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <!-- Bootstrap Icons CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Custom SaaS Dashboard Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       MAIN APPLICATION SHELL (Sidebar + Main Workspace)
+       ========================================================= -->
+  <div class="app-shell">
+
+    <!-- ==================== SIDEBAR NAVIGATION ==================== -->
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <!-- Brand Identity -->
+      <div class="sidebar-brand">
+        <div class="brand-icon" aria-hidden="true">SF</div>
+        <div class="brand-text">
+          <span class="brand-name">StudyFlow</span>
+          <span class="brand-tag">Task Manager UI</span>
+        </div>
+      </div>
+
+      <!-- Internship Milestone Badge -->
+      <div class="internship-badge">
+        <span class="badge-dot"></span>
+        <span>Growfinix • GFX-2026-2117</span>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="sidebar-nav">
+        <p class="nav-section-label">WORKSPACE</p>
+        <ul class="nav-list">
+          <li>
+            <a href="#dashboard-overview" class="nav-link active" aria-current="page">
+              <span class="nav-icon">&#9638;</span>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="#task-board" class="nav-link">
+              <span class="nav-icon">&#9745;</span>
+              <span>My Tasks</span>
+              <span class="nav-count">12</span>
+            </a>
+          </li>
+          <li>
+            <a href="#deadlines-panel" class="nav-link">
+              <span class="nav-icon">&#9200;</span>
+              <span>Upcoming Deadlines</span>
+              <span class="nav-count nav-count-warn">3</span>
+            </a>
+          </li>
+          <li>
+            <a href="#progress-panel" class="nav-link">
+              <span class="nav-icon">&#9673;</span>
+              <span>Course Progress</span>
+            </a>
+          </li>
+        </ul>
+
+        <p class="nav-section-label">COURSES</p>
+        <ul class="nav-list">
+          <li>
+            <a href="#task-board" class="nav-link">
+              <span class="course-dot dot-indigo"></span>
+              <span>CS301 • Data Structures</span>
+            </a>
+          </li>
+          <li>
+            <a href="#task-board" class="nav-link">
+              <span class="course-dot dot-teal"></span>
+              <span>WD201 • Frontend Lab</span>
+            </a>
+          </li>
+          <li>
+            <a href="#task-board" class="nav-link">
+              <span class="course-dot dot-amber"></span>
+              <span>AI402 • Machine Learning</span>
+            </a>
+          </li>
+          <li>
+            <a href="#task-board" class="nav-link">
+              <span class="course-dot dot-rose"></span>
+              <span>DB304 • Database Systems</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Student Profile Footer -->
+      <div class="sidebar-footer">
+        <div class="avatar-circle">BT</div>
+        <div class="student-meta">
+          <div class="student-name">B.Tech Student</div>
+          <div class="student-uni">Malla Reddy University</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT AREA ==================== -->
+    <div class="main-wrapper">
+
+      <!-- Top Header Bar -->
+      <header class="topbar">
+        <div class="topbar-title-group">
+          <h1 class="page-title">Student Task Manager</h1>
+          <p class="page-subtitle">Semester 5 • Academic Workspace &amp; Milestone Tracker</p>
+        </div>
+
+        <!-- Search, Filter & Primary Action Controls (UI Ready) -->
+        <div class="topbar-actions">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input
+              type="search"
+              class="form-control search-input"
+              placeholder="Search assignments, courses..."
+              aria-label="Search tasks"
+            />
+          </div>
+
+          <select class="form-select filter-select" aria-label="Filter tasks by status">
+            <option value="all" selected>All Statuses</option>
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed</option>
+          </select>
+
+          <button type="button" class="btn btn-primary btn-new-task">
+            + New Task
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Dashboard Content -->
+      <main class="dashboard-content">
+
+        <!-- ==================== 1. TASK SUMMARY KPI CARDS ==================== -->
+        <section id="dashboard-overview" class="kpi-grid" aria-label="Task Summary">
+          <article class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Total Tasks</span>
+              <span class="kpi-icon-box kpi-total">&#9776;</span>
+            </div>
+            <div class="kpi-value">12</div>
+            <div class="kpi-footer">Across 4 active B.Tech courses</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Pending</span>
+              <span class="kpi-icon-box kpi-pending">&#9675;</span>
+            </div>
+            <div class="kpi-value">4</div>
+            <div class="kpi-footer">2 due within 48 hours</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">In Progress</span>
+              <span class="kpi-icon-box kpi-progress">&#8635;</span>
+            </div>
+            <div class="kpi-value">3</div>
+            <div class="kpi-footer">Active lab &amp; project work</div>
+          </article>
+
+          <article class="kpi-card">
+            <div class="kpi-header">
+              <span class="kpi-label">Completed</span>
+              <span class="kpi-icon-box kpi-completed">&#10003;</span>
+            </div>
+            <div class="kpi-value">5</div>
+            <div class="kpi-footer">41.7% semester completion</div>
+          </article>
+        </section>
+
+        <!-- ==================== 2. PROGRESS & UPCOMING DEADLINES ==================== -->
+        <section class="overview-grid" aria-label="Progress and Deadlines">
+          <!-- Progress Indicator Card -->
+          <article id="progress-panel" class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Semester Progress Overview</h2>
+                <p class="panel-subtitle">Task completion breakdown for current sprint</p>
+              </div>
+              <span class="progress-percent-badge">42% Done</span>
+            </div>
+
+            <div class="progress-track-lg" role="progressbar" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-fill-completed" style="width: 42%;" title="Completed: 5 tasks"></div>
+              <div class="progress-fill-active" style="width: 25%;" title="In Progress: 3 tasks"></div>
+            </div>
+
+            <div class="progress-legend">
+              <div class="legend-item">
+                <span class="legend-dot dot-completed"></span>
+                <span>Completed (5)</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot dot-progress"></span>
+                <span>In Progress (3)</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot dot-pending"></span>
+                <span>Pending (4)</span>
+              </div>
+            </div>
+
+            <div class="course-bars">
+              <div class="course-bar-row">
+                <span class="course-bar-label">WD201 • Frontend Lab</span>
+                <div class="mini-track"><div class="mini-fill fill-teal" style="width: 75%;"></div></div>
+                <span class="course-bar-pct">75%</span>
+              </div>
+              <div class="course-bar-row">
+                <span class="course-bar-label">CS301 • Data Structures</span>
+                <div class="mini-track"><div class="mini-fill fill-indigo" style="width: 50%;"></div></div>
+                <span class="course-bar-pct">50%</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Deadlines Card -->
+          <article id="deadlines-panel" class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Upcoming Deadlines</h2>
+                <p class="panel-subtitle">Prioritized by submission date</p>
+              </div>
+              <span class="panel-badge-urgent">3 Due Soon</span>
+            </div>
+
+            <ul class="deadline-list">
+              <li class="deadline-item">
+                <div class="deadline-date-box urgent">
+                  <span class="date-day">16</span>
+                  <span class="date-month">DEC</span>
+                </div>
+                <div class="deadline-info">
+                  <div class="deadline-title">Binary Search Tree Lab Report</div>
+                  <div class="deadline-meta">CS301 • High Priority</div>
+                </div>
+                <span class="status-pill status-in-progress">In Progress</span>
+              </li>
+
+              <li class="deadline-item">
+                <div class="deadline-date-box">
+                  <span class="date-day">18</span>
+                  <span class="date-month">DEC</span>
+                </div>
+                <div class="deadline-info">
+                  <div class="deadline-title">Responsive Navbar &amp; Grid UI</div>
+                  <div class="deadline-meta">WD201 • High Priority</div>
+                </div>
+                <span class="status-pill status-pending">Pending</span>
+              </li>
+
+              <li class="deadline-item">
+                <div class="deadline-date-box">
+                  <span class="date-day">21</span>
+                  <span class="date-month">DEC</span>
+                </div>
+                <div class="deadline-info">
+                  <div class="deadline-title">ER Diagram &amp; Normalization Quiz</div>
+                  <div class="deadline-meta">DB304 • Medium Priority</div>
+                </div>
+                <span class="status-pill status-pending">Pending</span>
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- ==================== 3. TASK MANAGEMENT SECTION ==================== -->
+        <section id="task-board" class="task-section" aria-label="Task Management">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Active Task Board</h2>
+              <p class="section-subtitle">Structured academic tasks with status labels and priority tracking</p>
+            </div>
+            <div class="filter-pills" role="group" aria-label="Quick status filters">
+              <button type="button" class="filter-pill active">All (6)</button>
+              <button type="button" class="filter-pill">Pending (2)</button>
+              <button type="button" class="filter-pill">In Progress (2)</button>
+              <button type="button" class="filter-pill">Completed (2)</button>
+            </div>
+          </div>
+
+          <!-- Task Cards Grid -->
+          <div class="task-cards-grid">
+
+            <!-- Task Card 1 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-indigo">CS301 • Data Structures</span>
+                <span class="status-pill status-in-progress">In Progress</span>
+              </div>
+              <h3 class="task-card-title">Implement AVL Tree Rotations</h3>
+              <p class="task-card-desc">
+                Write insertion, LL/RR/LR/RL balancing rotations, and time-complexity notes for lab evaluation.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-high">&#9679; High Priority</span>
+                <span class="due-date">Due: 16 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">3 / 5 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+            <!-- Task Card 2 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-teal">WD201 • Frontend Lab</span>
+                <span class="status-pill status-completed">Completed</span>
+              </div>
+              <h3 class="task-card-title">Build Student Dashboard Wireframe</h3>
+              <p class="task-card-desc">
+                Create semantic HTML5 layout with Bootstrap 5 grid, sidebar navigation, and summary KPI cards.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-medium">&#9679; Medium Priority</span>
+                <span class="due-date">Due: 14 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">4 / 4 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+            <!-- Task Card 3 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-amber">AI402 • Machine Learning</span>
+                <span class="status-pill status-pending">Pending</span>
+              </div>
+              <h3 class="task-card-title">Linear Regression Dataset Cleanup</h3>
+              <p class="task-card-desc">
+                Handle missing values, normalize numerical features, and prepare train/test split notebook.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-high">&#9679; High Priority</span>
+                <span class="due-date">Due: 18 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">0 / 4 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+            <!-- Task Card 4 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-rose">DB304 • Database Systems</span>
+                <span class="status-pill status-pending">Pending</span>
+              </div>
+              <h3 class="task-card-title">3NF Normalization Case Study</h3>
+              <p class="task-card-desc">
+                Convert university enrollment schema from 1NF to 3NF and verify foreign key constraints.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-medium">&#9679; Medium Priority</span>
+                <span class="due-date">Due: 21 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">1 / 3 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+            <!-- Task Card 5 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-teal">WD201 • Frontend Lab</span>
+                <span class="status-pill status-in-progress">In Progress</span>
+              </div>
+              <h3 class="task-card-title">CSS3 Custom Theme &amp; Cards</h3>
+              <p class="task-card-desc">
+                Apply consistent spacing, accessible color contrast, and status badge styling across all cards.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-low">&#9679; Low Priority</span>
+                <span class="due-date">Due: 19 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">2 / 3 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+            <!-- Task Card 6 -->
+            <article class="task-card">
+              <div class="task-card-top">
+                <span class="course-tag tag-indigo">CS301 • Data Structures</span>
+                <span class="status-pill status-completed">Completed</span>
+              </div>
+              <h3 class="task-card-title">Stack &amp; Queue Practice Sheet</h3>
+              <p class="task-card-desc">
+                Solved 10 infix-to-postfix and circular queue problems with dry-run complexity verification.
+              </p>
+              <div class="task-meta-row">
+                <span class="priority-tag priority-low">&#9679; Low Priority</span>
+                <span class="due-date">Due: 13 Dec 2026</span>
+              </div>
+              <div class="task-card-footer">
+                <span class="subtask-info">5 / 5 steps done</span>
+                <button type="button" class="btn-card-action">View Details</button>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle CDN -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+</body>
+</html>
